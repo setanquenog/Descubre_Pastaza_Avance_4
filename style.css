@@ -1,0 +1,318 @@
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #34443b;
+    background-color: #ffffff;
+    line-height: 1.7;
+}
+
+
+/* ENCABEZADO PRINCIPAL */
+
+.hero {
+    background: linear-gradient(
+        rgba(8, 55, 39, 0.78),
+        rgba(8, 55, 39, 0.78)
+    ),
+    url("Imagen_Pastaza.png");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 110px 20px;
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 5px #222;
+}
+
+.hero p {
+    font-size: 1.2rem;
+}
+
+
+/* MENÚ DE NAVEGACIÓN */
+
+.navbar-custom {
+    background-color: #174d38;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-custom .navbar-brand {
+    font-size: 1.3rem;
+}
+
+.navbar-custom .nav-link {
+    color: white;
+    margin-left: 12px;
+    transition: 0.3s;
+}
+
+.navbar-custom .nav-link:hover {
+    color: #a9e8bd;
+}
+
+
+/* TÍTULOS Y TEXTOS */
+
+.section-title {
+    color: #17613f;
+    font-size: 2rem;
+    font-weight: 750;
+    margin-bottom: 20px;
+}
+
+.section-text {
+    font-size: 1.1rem;
+    color: #5c6b61;
+}
+
+
+/* SECCIÓN QUIÉNES SOMOS */
+
+.about-section {
+    background-color: #f0f7f2;
+}
+
+.about-image {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border: 5px solid white;
+}
+
+.about-section p {
+    text-align: justify;
+}
+
+
+/* TARJETAS DE SERVICIOS */
+
+.tourist-card {
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tourist-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.13) !important;
+}
+
+.card-icon {
+    background-color: #e0f1e5;
+    color: #17613f;
+    text-align: center;
+    padding: 25px;
+    font-size: 3rem;
+}
+
+.tourist-card .card-title {
+    color: #17613f;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.tourist-card .card-text {
+    color: #68776c;
+}
+
+.tourist-card ul {
+    padding-left: 20px;
+}
+
+.tourist-card li {
+    margin-bottom: 8px;
+}
+
+
+/* SECCIÓN DEL VIDEO */
+
+.video-section {
+    background-color: #f0f7f2;
+}
+
+.video-container {
+    max-width: 850px;
+    margin: auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* RECOMENDACIONES */
+
+.recommendation-box {
+    background-color: #e6f3e9;
+    border-left: 6px solid #278452;
+}
+
+.recommendation-box li {
+    margin-bottom: 12px;
+}
+
+
+/* CONTACTO */
+
+.contact-section {
+    background-color: #f0f7f2;
+}
+
+.contact-info {
+    background-color: #174d38;
+    color: white;
+}
+
+.contact-info h3,
+.contact-info h4 {
+    font-weight: bold;
+}
+
+.contact-info a {
+    color: #c3f0d0;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.social-links {
+    display: flex;
+    gap: 18px;
+}
+
+.social-links a {
+    font-size: 1.8rem;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    transform: scale(1.2);
+    color: white;
+}
+
+.form-control {
+    border-radius: 8px;
+    padding: 11px;
+    border: 1px solid #cbd9ce;
+}
+
+.form-control:focus {
+    border-color: #278452;
+    box-shadow: 0 0 0 0.2rem rgba(39, 132, 82, 0.15);
+}
+
+.btn-success {
+    background-color: #218451;
+    border-color: #218451;
+}
+
+.btn-success:hover {
+    background-color: #155c37;
+    border-color: #155c37;
+}
+
+
+/* PIE DE PÁGINA */
+
+.footer {
+    background-color: #103b2b;
+    color: white;
+}
+
+.footer h3 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.footer p {
+    margin-bottom: 8px;
+}
+
+.footer hr {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+
+/* DISEÑO RESPONSIVO */
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 75px 15px;
+        min-height: 320px;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .section-title {
+        font-size: 1.6rem;
+    }
+
+    .about-image {
+        max-height: 300px;
+    }
+
+    .navbar-custom .nav-link {
+        margin-left: 0;
+        padding: 10px;
+    }
+
+    .contact-info {
+        text-align: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 1.9rem;
+    }
+
+    .hero {
+        padding: 60px 12px;
+    }
+
+    .section-title {
+        font-size: 1.4rem;
+    }
+
+    .card-icon {
+        font-size: 2.3rem;
+    }
+
+}
